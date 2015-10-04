@@ -8,7 +8,7 @@ A quick list of resources to getting up to speed with the tools and platform we 
 
 
 ###Install and Learn Java
-
++ [Java Code Academy](https://www.codecademy.com/en/courses/learn-java)
 ###Code and Android Studio
 + [FTC Iowa Android Studio Instructions](https://github.com/KickstartRobotics/2015-2016/raw/master/Android%20Studio%20Install%20Instructions.pdf)
 
