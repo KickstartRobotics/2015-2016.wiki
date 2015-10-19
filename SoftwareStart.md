@@ -12,5 +12,6 @@ A quick list of resources to getting up to speed with the tools and platform we 
 
 ###Code and Android Studio
 + [FTC Iowa Android Studio Instructions](https://github.com/KickstartRobotics/2015-2016/raw/master/Android%20Studio%20Install%20Instructions.pdf)
++ [Code Standards] (https://docs.google.com/document/d/1nrN0bzfpaEJCH1awmhpz1jCMenEn58SOamPuzuVJteQ/edit)
 
 ###Testing
