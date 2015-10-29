@@ -10,6 +10,9 @@
 ## 1.2.0 One Top level Declaration
 1.2.1 Each class has its own file
 
+    SomeClass.class
+    Myclass.class
+    Myclass.class //Dont do this!!! You can't have overloaded classes
 
 ## 1.3.0 Use a logical order to class members
 1.3.1 Find an order for your members and keep it consistent throughout  
