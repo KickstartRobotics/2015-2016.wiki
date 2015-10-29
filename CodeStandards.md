@@ -20,5 +20,31 @@ You can do this alphabetically or order of relevance or any other appropriate or
 
 #2 Formating
 ##2.1 No Line-Wrapping
-donotdoThis (this will never be appropriate so never deo this because you are being told right now that this is not good formating practice)
-#2.2
+donotdoThis (this will never be appropriate so never do this because you are being told right now that this is not good formating practice)
+
+##2.2 Use Braces With if, else, while, do, and for Statements
+2.2.1 This will help to define the beginning and the end of statements
+
+##2.3 Each Time a New Block is Opened, Add an Indent of Two Spaces
+2.3.1 You should indent before adding each layer of your logic
+
+##2.4 One Statement Per Line
+2.4.1 A statement is a line with a ";" at the end
+
+##2.5 The Colummn Limit is 100
+2.5.1 You should have 100 or less characters per line
+
+##2.6 Use a Blank Line Between Consecutive Members of a Class
+2.6.1 Separate each member for better readability
+
+##2.7 Use a Blank Line to Separate Statements Logically Into Groups
+2.7.1 Combine things like initializing same type of variables into one
+
+##2.8 One Variable Per Declaration
+2.8.1 e.g. int variable = 9
+
+##2.9 Block comment style
+
+#3 Naming
+
+##3.1 
