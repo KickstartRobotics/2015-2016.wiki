@@ -8,9 +8,9 @@
     import java.awt.Canvas;
 
 ## 1.2.0 One Top level Declaration
-2.1 Each class has its own file
+1.2.1 Each class has its own file
 
 
 ## 1.3.0 Use a logical order to class members
-3.1 Find an order for your members and keep it consistent throughout  
+1.3.1 Find an order for your members and keep it consistent throughout  
 You can do this alphabetically or order of relevance or any other appropriate order thought up
