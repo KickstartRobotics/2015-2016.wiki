@@ -12,7 +12,7 @@
 
     SomeClass.class
     Myclass.class
-    Myclass.class //Dont do this!!! You can't have overloaded classes
+    Myclass.class //Don't do this!!! You can't have overloaded classes
 
 ## 1.3 Use a logical order to class members
 1.3.1 Find an order for your members and keep it consistent throughout  
@@ -41,22 +41,50 @@
 ##2.3 Each Time a New Block is Opened, Add an Indent of Two Spaces
 2.3.1 You should indent before adding each layer of your logic
 
+    if (x == true)
+    {
+      doThis(); //this indent is here to show that it only happens when the condition is met
+    } 
+
 ##2.4 One Statement Per Line
 2.4.1 A statement is a line with a ";" at the end
+
+    thisIsGood();
+    this() is() bad()
 
 ##2.5 The Colummn Limit is 100
 2.5.1 You should have 100 or less characters per line
 
+    If (characters > 100) {//then start a new line fool!}
+
 ##2.6 Use a Blank Line Between Consecutive Members of a Class
 2.6.1 Separate each member for better readability
+
+    Public int method ()
+    {
+      return 3;
+    }
+    //This is the space
+    Private double number1 = 5;
 
 ##2.7 Use a Blank Line to Separate Statements Logically Into Groups
 2.7.1 Combine things like initializing same type of variables into one
 
+    Static int staticVariable = 9; 
+    //This space separates static and instance variables in the intialization 
+    int nonStaticVariable = 14;
+
 ##2.8 One Variable Per Declaration
-2.8.1 e.g. int variable = 9
+2.8.1 Helps readability by separating variables
+
+    int variable; //good
+    int variable, variable2, variable3 ; //bad
 
 ##2.9 Block comment style
+
+    /*This is block comment style
+    Use it when writing long comments
+    Like when you are describing a method before coding it */
 
 #3 Naming
 
@@ -66,7 +94,7 @@
 ##3.2 Class Name Written in UpperCamelCase
 
 ##3.3 Method Name Written in lowerCamelCase
-3.3.1 moveForward()
+    moveForward()
 
 ##3.4 Constants are ALLCAPS
 3.4.1 Constants are values that do not change
