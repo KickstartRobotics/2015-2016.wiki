@@ -47,4 +47,13 @@ donotdoThis (this will never be appropriate so never do this because you are bei
 
 #3 Naming
 
-##3.1 
+##3.1 Package Names All in Lowercase
+3.1.1 Stuff from libraries are packages
+
+##3.2 Class Name Written in UpperCamelCase
+
+##3.3 Method Name Written in lowerCamelCase
+3.3.1 moveForward()
+
+##3.4 Constants are ALLCAPS
+3.4.1 Constants are values that do not change
