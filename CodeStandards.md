@@ -13,4 +13,5 @@
 
 ## 3. Use a logical order to class members
 3.1 Find an order for your members and keep it consistent throughout
+
 You can do this alphabetically or order of relevance or any other appropriate order thought up
