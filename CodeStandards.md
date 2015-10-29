@@ -16,14 +16,27 @@
 
 ## 1.3 Use a logical order to class members
 1.3.1 Find an order for your members and keep it consistent throughout  
-You can do this alphabetically or order of relevance or any other appropriate order thought up
+1.3.2 You can do this alphabetically or order of relevance or any other appropriate order thought up
+
+    //here is one possible way to organize your class members
+    private static variable1; //static variables first
+    protected variable2; //instance variables
+    class1(); //constructors
+    public int method1(); //methods
 
 #2 Formating
 ##2.1 No Line-Wrapping
-donotdoThis (this will never be appropriate so never do this because you are being told right now that this is not good formating practice)
+
+    donotdoThis (this will never be appropriate so never do this because you are being told right 
+    now that this is not good formating practice);
 
 ##2.2 Use Braces With if, else, while, do, and for Statements
 2.2.1 This will help to define the beginning and the end of statements
+
+    if (x == true)
+    {
+      doThis();
+    } 
 
 ##2.3 Each Time a New Block is Opened, Add an Indent of Two Spaces
 2.3.1 You should indent before adding each layer of your logic
