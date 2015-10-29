@@ -3,7 +3,7 @@
 1.1.1 When importing list all classes imported and don’t use wild card modifiers  
  
     import java.awt.*; //don't do this, it clutters your local namespace
-    import java.awt.Panel;
+    import java.awt.Panel; //List out everything like this
     import java.awt.Graphics;
     import java.awt.Canvas;
 
