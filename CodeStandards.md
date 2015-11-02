@@ -91,10 +91,17 @@
 ##3.1 Package Names All in Lowercase
 3.1.1 Stuff from libraries are packages
 
+    something.something.somethingelse
+
 ##3.2 Class Name Written in UpperCamelCase
 
+    ThisClassName.class
+
 ##3.3 Method Name Written in lowerCamelCase
-    moveForward()
+
+    moveForward();
 
 ##3.4 Constants are ALLCAPS
 3.4.1 Constants are values that do not change
+
+    const int FULLMOTORPOWER = 7;
