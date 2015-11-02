@@ -14,11 +14,9 @@
     Myclass.class
     Myclass.class //Don't do this!!! You can't have overloaded classes
 
-## 1.3 Use a logical order to class members
-1.3.1 Find an order for your members and keep it consistent throughout  
-1.3.2 You can do this alphabetically or order of relevance or any other appropriate order thought up
+## 1.3 Use this order for class members
 
-    //here is one possible way to organize your class members
+    private const variable0 = 0; //constant variables
     private static variable1; //static variables first
     protected variable2; //instance variables
     class1(); //constructors
@@ -101,7 +99,7 @@
 
     moveForward();
 
-##3.4 Constants are ALLCAPS
+##3.4 Constants are ALL_CAPS with underscores
 3.4.1 Constants are values that do not change
 
-    const int FULLMOTORPOWER = 7;
+    const int FULL_MOTOR_POWER = 7;
