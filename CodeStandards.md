@@ -135,4 +135,9 @@
     public int methodName (...) {
          // method body with a return statement
     }
+##4.2 variables
 
+    /**
+    * Description of the variable here.
+    */
+    private int debug = 0;
